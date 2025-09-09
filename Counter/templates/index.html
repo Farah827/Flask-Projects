@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+</head>
+<body>
+    <h1>Counter {{counter}}</h1>
+    <h1>visits {{visit}}</h1>
+
+    <a href="/">+1</a><br>
+    <a href="/add2">+2</a><br>
+    <a href="/reset">Reset</a><br>
+    <a href="/destroy-session">Destroy session</a>
+
+    <form action="/increment" method="POST">
+        <label>Increment by:</label>
+        <input type="number" name="increment">
+        <button type="submit">Add</button>
+
+    </form>
+    
+</body>
+</html>

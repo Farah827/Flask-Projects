@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>great number</title>
+    <style>
+        .message {
+            font-size: 20px;
+            padding: 10px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        .red {
+            background-color: #ffcccc;
+            color: red;
+        }
+        .green {
+            background-color: #ccffcc;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1>welcome to the great number game!</h1>
+    <p>I'm thinking of a number between 1 and 100</p>
+    {% if message %}
+        <h3 style="color: {{color}};">{{message}}</h3>
+    {% endif %}    
+       
+        {% if not gameOver %}
+            <form action="/guess" method="POST"> 
+                <input type="number" name="guess">
+                <button type="submit">Guess</button>
+            </form>
+    {% else %}  
+     <a href="/reset">Play Again</a>
+            {% if color == 'green' %}
+            <form action="/winners" method="POST">
+                <input type="text" name="winnerName" placeholder="Enter your name">
+                <button type="submit">save to Leader Board</button>
+            </form>
+            {% endif %}
+
+
+    {% endif %}    
+</body>
+</html>

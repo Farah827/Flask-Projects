@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Form</title>
+</head>
+<body>
+    <form action="/result" method="post" class="m-5 p-5 border rounded shadow">
+        <div class="">
+            <label for="name" class="form-label">Your Name:</label>
+            <input type="text" name="name" class="form-control" >
+        </div>
+
+        <div class="">
+            <label for="location" class="form-label">Dojo Location: </label>
+            <select name="location" id="location" class="form-control">
+                <option value="a">A</option>
+                <option value="b">B</option>
+                <option value="c">C</option>
+            </select>
+        </div>
+
+        <div  class="mb-3 mt-3">
+            <label for="language" class="form-label">Favorite Languge: </label>
+            <select name="language" id="language"  class="custom-select form-control">
+                <option value="python">Pyhton</option>
+                <option value="java">Java</option>
+                <option value="js">JS</option>
+            </select>
+        </div>
+
+        <div>
+            <label class="form-label mb-3 mt-3">Hobbies:</label>
+            <div>
+                <input type="checkbox" name="hobbies" value="coding" id="coding" class="form-check-input">
+                <label for="coding" class="form-check-label">Coding</label>
+            </div>
+            <div>
+                <input type="checkbox" name="hobbies" id="reading" value="reading" class="form-check-input">
+                <label for="reading" class="form-check-label">Reading</label>
+            </div>
+        </div>
+
+        <div>
+            <label class="form-label mb-3 mt-3">Gender:</label>
+            <div>
+                <input type="radio" name="gender" id="female" value="female" class="form-check-input">
+                <label for="female" class="form-check-label">Female</label>
+            </div>
+            <div>
+                <input type="radio" name="gender" id="male" value="male" class=""form-check-input>
+                <label for="male" class="form-check-label">Male</label>
+            </div>
+        </div>
+
+        <div  class="mb-3 mt-3">
+            <label for="comments" class="form-label ">Comments (optioanl):</label>
+            <textarea name="comments" id="comments"  class="form-control"></textarea>
+        </div>
+        <button class="p-2 border rounded">Submiit</button>
+
+
+    </form>
+</body>
+</html>
